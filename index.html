@@ -1234,7 +1234,8 @@
     w.el.style.left = (w.spot.x + w.ox) + "%";
     w.el.style.top  = (w.spot.y + w.oy) + "%";
   });
-  if(state.motion) resumeWalkers();
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(state.motion && !reduceMotion) resumeWalkers();
 
   /* ── 스크롤 따라 현재 방 표시 ── */
   if("IntersectionObserver" in window){
