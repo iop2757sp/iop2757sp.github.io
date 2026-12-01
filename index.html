@@ -145,6 +145,8 @@
   .aroom svg{display:block;width:100%;height:100%}
   .aroom.pantry{left:2.5%;width:43%}
   .aroom.dining{right:2.5%;width:43%}
+  .aroom.hall{left:46.5%;width:7%;top:0;bottom:0;border-radius:0;border:0;background:transparent;box-shadow:none;overflow:visible}
+  .aroom.hall svg{width:100%;height:100%}
   .aroom .rlabel{
     position:absolute;top:5px;left:6px;display:inline-flex;align-items:center;gap:3px;
     font-size:9px;font-weight:800;letter-spacing:-.3px;color:#5A3818;
@@ -155,7 +157,7 @@
   /* ── 움직이는 캐릭터 ── */
   .sprite-layer{position:absolute;inset:0;z-index:2;pointer-events:none}
   .sp{
-    position:absolute;width:8.6%;transform:translate(-50%,-50%);
+    position:absolute;width:11.2%;transform:translate(-50%,-50%);
     transition:left 2.5s ease-in-out,top 2.5s ease-in-out;will-change:left,top
   }
   .sp svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 2px 2px rgba(74,44,18,.24))}
@@ -345,7 +347,7 @@
           <p class="sub">2026.12.01 화요일 · 우리 동네 · 토끼가 관리 중</p>
         </div>
       </div>
-      <div class="live"><span class="dot"></span>5개 방 가동</div>
+      <div class="live"><span class="dot"></span>7곳 가동</div>
     </div>
     <p class="hello">어서 오세요. 오늘 토끼가 돌린 일과 내일 10시 견학 신청까지 한눈에 모아 뒀어요.</p>
     <div class="stats">
@@ -384,6 +386,21 @@
 
       <!-- ── 아래층: 탕비실 · 식사 ── -->
       <div class="annex">
+        <div class="aroom hall">
+          <svg viewBox="0 0 12 46" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 0h12v46H0z" fill="#D3A87C"/>
+            <path d="M0 0v46" stroke="#C39366" stroke-width=".6"/>
+            <path d="M12 0v46" stroke="#C39366" stroke-width=".6"/>
+            <rect x="1.4" y="9" width="9.2" height="1.6" rx=".6" fill="#B98757"/>
+            <rect x="1.4" y="14" width="9.2" height="1.6" rx=".6" fill="#BD8B5B"/>
+            <rect x="1.4" y="19" width="9.2" height="1.6" rx=".6" fill="#B98757"/>
+            <rect x="1.4" y="24" width="9.2" height="1.6" rx=".6" fill="#BD8B5B"/>
+            <rect x="1.4" y="29" width="9.2" height="1.6" rx=".6" fill="#B98757"/>
+            <rect x="1.4" y="34" width="9.2" height="1.6" rx=".6" fill="#BD8B5B"/>
+            <path d="M6 3.4v3m0 0l-1.4-1.4M6 6.4l1.4-1.4" stroke="#8A5E33" stroke-width=".8" stroke-linecap="round" fill="none"/>
+            <text x="6" y="42.4" text-anchor="middle" font-size="3.4" font-weight="700" fill="#7A5230" font-family="Pretendard,'Apple SD Gothic Neo',sans-serif">복도</text>
+          </svg>
+        </div>
         <div class="aroom pantry">
           <span class="rlabel"><i>☕</i>탕비실</span>
           <svg viewBox="0 0 62 46" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -454,7 +471,7 @@
       <div class="sprite-layer" id="sprites" aria-hidden="true">
 
         <!-- 지휘실 민트 토끼 -->
-        <div class="sp sp-hq" data-home="hq" style="left:55.5%;top:27.1%;width:8.6%">
+        <div class="sp sp-hq" data-home="hq" style="left:55.5%;top:26.4%;width:11.2%">
           <span class="bubble"></span>
           <svg viewBox="0 0 44 50">
             <ellipse class="sh" cx="22" cy="47.6" rx="10" ry="2.4"/>
@@ -484,7 +501,7 @@
         </div>
 
         <!-- 쇼핑 · 구독 캐릭터 -->
-        <div class="sp sp-shop" data-home="shop" style="left:10%;top:33.9%;width:8.6%">
+        <div class="sp sp-shop" data-home="shop" style="left:10%;top:33.1%;width:11.2%">
           <span class="bubble"></span>
           <svg viewBox="0 0 44 50">
             <ellipse class="sh" cx="22" cy="47.6" rx="9.6" ry="2.4"/>
@@ -516,7 +533,7 @@
         </div>
 
         <!-- 사진 · 공모전 사진작가 -->
-        <div class="sp sp-photo" data-home="photo" style="left:70%;top:20.2%;width:9.2%">
+        <div class="sp sp-photo" data-home="photo" style="left:70%;top:19.4%;width:11.8%">
           <span class="bubble"></span>
           <svg viewBox="0 0 50 52">
             <ellipse class="sh" cx="24" cy="49.4" rx="10" ry="2.4"/>
@@ -545,7 +562,7 @@
         </div>
 
         <!-- 밀키트 · 스토어 요리사 -->
-        <div class="sp sp-meal" data-home="meal" style="left:79%;top:30.6%;width:9%">
+        <div class="sp sp-meal" data-home="meal" style="left:79%;top:29.8%;width:11.8%">
           <span class="bubble"></span>
           <svg viewBox="0 0 46 54">
             <ellipse class="sh" cx="23" cy="51" rx="11" ry="2.6"/>
@@ -576,7 +593,7 @@
         </div>
 
         <!-- 쌍둥이 · 나들이 -->
-        <div class="sp sp-twin" data-home="twin" style="left:47%;top:58%;width:11.5%">
+        <div class="sp sp-twin" data-home="twin" style="left:47%;top:57.2%;width:15%">
           <span class="bubble"></span>
           <svg viewBox="0 0 74 60">
             <ellipse class="sh" cx="26" cy="56" rx="8" ry="2.2"/>
@@ -1126,10 +1143,11 @@
   /* 탕비실·식사를 조금 더 자주 들르도록 가중치를 둔 목적지 후보 */
   var POOL = ["hq","shop","photo","meal","twin","pantry","pantry","dining","dining"];
   var walkers = [];
-  Array.prototype.forEach.call(document.querySelectorAll(".sp[data-home]"), function(el){
-    var home = el.getAttribute("data-home");
-    walkers.push({ el:el, bubble:el.querySelector(".bubble"), home:home,
-                   spotKey:home, spot:SPOTS[home], timer:null, btimer:null });
+  var SPREAD = [[0,0],[-3.2,1.4],[3.2,-1.4],[0,2.6],[-2.6,-2]];
+  Array.prototype.forEach.call(document.querySelectorAll(".sp[data-home]"), function(el, i){
+    var home = el.getAttribute("data-home"), off = SPREAD[i % SPREAD.length];
+    walkers.push({ el:el, bubble:el.querySelector(".bubble"), home:home, ox:off[0], oy:off[1],
+                   spotKey:home, targetKey:home, spot:SPOTS[home], timer:null, btimer:null });
   });
 
   function walkDur(a, b){
@@ -1147,7 +1165,10 @@
     w.btimer = setTimeout(function(){ b.classList.remove("on"); }, 2500);
   }
   function walkTo(w, key){
-    var target = SPOTS[key], legs = [];
+    var base = SPOTS[key];
+    var target = { x: base.x + w.ox, y: base.y + w.oy, zone: base.zone };
+    w.targetKey = key;
+    var legs = [];
     if(w.spot.zone !== target.zone) legs.push(HALL);
     legs.push(target);
     if(w.bubble) w.bubble.classList.remove("on");
@@ -1173,7 +1194,10 @@
     })();
   }
   function nextWalk(w){
-    var opts = POOL.filter(function(k){ return k !== w.spotKey; });
+    var taken = {};
+    walkers.forEach(function(o){ if(o !== w && o.targetKey) taken[o.targetKey] = 1; });
+    var opts = POOL.filter(function(k){ return k !== w.spotKey && !taken[k]; });
+    if(!opts.length) opts = POOL.filter(function(k){ return k !== w.spotKey; });
     walkTo(w, opts[Math.floor(Math.random() * opts.length)]);
   }
   function resumeWalkers(){
@@ -1196,8 +1220,8 @@
     });
   }
   walkers.forEach(function(w){
-    w.el.style.left = w.spot.x + "%";
-    w.el.style.top  = w.spot.y + "%";
+    w.el.style.left = (w.spot.x + w.ox) + "%";
+    w.el.style.top  = (w.spot.y + w.oy) + "%";
   });
   if(state.motion) resumeWalkers();
 
